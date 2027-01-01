@@ -1,0 +1,10 @@
+.secrets
+.env
+.env.*
+data
+output
+node_modules
+.playwright-cli
+.git
+.vercel
+*.zip

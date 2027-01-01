@@ -1,0 +1,13 @@
+node_modules/
+data/
+.secrets/
+.wrangler/
+.vercel/
+.env*
+!.env.example
+.dev.vars*
+output/
+.playwright-cli/
+.DS_Store
+*.sqlite*
+*.log

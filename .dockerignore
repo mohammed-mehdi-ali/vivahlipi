@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+.secrets
+data
+output
+.playwright-cli
+node_modules
+*.zip
