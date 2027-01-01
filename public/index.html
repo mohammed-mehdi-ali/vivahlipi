@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ee">
+  <meta name="description" content="Explore illustrated Indian wedding invitations, personalize your design and share your celebration with guests.">
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/styles.css?v=atelier-6">
+  <title>VivahLipi — Illustrated wedding invitations</title>
+  <script type="module" src="/app.js?v=inbox-7"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="top"></div>
+  <div class="studio-ribbon"><div class="wrap"><span>Indian wedding stationery</span><span>Digital invitation studio</span></div></div>
+  <header class="site-header" id="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="VivahLipi home">
+        <svg class="brand-mark" viewBox="0 0 42 46" aria-hidden="true"><path d="M4 42V20Q3 12 11 10Q13 4 21 2Q29 4 31 10Q39 12 38 20V42Z"/><path d="M9 39V21Q8 15 15 13Q16 8 21 7Q26 8 27 13Q34 15 33 21V39Z"/><path d="M21 15l2.4 6.6L30 24l-6.6 2.4L21 33l-2.4-6.6L12 24l6.6-2.4Z"/></svg>
+        <span data-brand>VivahLipi</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#collection">Designs</a><a href="#pricing">Pricing</a><a href="#how-it-works">How it works</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button-dark header-cta" data-action="create">Request invitation <span aria-hidden="true">↗</span></button>
+        <button class="icon-button menu-toggle" data-action="menu" aria-label="Open menu" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#collection">Designs</a><a href="#pricing">Pricing</a><a href="#how-it-works">How it works</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
+      <button data-action="create">Request invitation</button>
+    </nav>
+  </header>
+  <main id="main">
+    <div id="home">
+      <section class="hero">
+        <div class="hero-inner wrap">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> <span id="hero-eyebrow">The illustrated collection</span></div>
+            <h1><span id="hero-title">Wedding stories,</span><br><em id="hero-accent">beautifully told.</em></h1>
+            <p id="hero-description">Discover digital wedding invitations inspired by Indian heritage. Choose a design, add your details and share your celebration with a single link.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#collection">Explore designs <span aria-hidden="true">→</span></a>
+              <a class="under-link" href="#how-it-works">How ordering works <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="hero-price">₹499 per digital invitation</p>
+          </div>
+          <div class="featured" aria-label="Featured invitation design">
+            <div class="art-stack">
+              <a class="featured-art" id="featured-art-link" data-design-link href="/design/palace-ivory" aria-label="Preview featured design">
+                <img id="featured-image" src="/assets/palace-ivory.svg" alt="Illustrated ivory palace beside a lake, framed by gold florals" fetchpriority="high">
+              </a>
+            </div>
+            <div class="featured-caption">
+              <div><span class="small-label">Featured design</span><strong id="featured-name">Palace Ivory</strong></div>
+              <div class="slider-controls">
+                <span id="featured-index" class="slide-index">01 / 06</span>
+                <button class="round-control" data-action="previous" aria-label="Previous featured design">←</button>
+                <button class="round-control" data-action="next" aria-label="Next featured design">→</button>
+              </div>
+            </div>
+            <a class="featured-preview-link" id="featured-link" data-design-link href="/design/palace-ivory">View design <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+      <div class="benefits">
+        <div class="wrap benefits-inner">
+          <div><span class="benefit-icon" aria-hidden="true">✧</span><span>Original illustrations</span></div>
+          <div><span class="benefit-icon" aria-hidden="true">◷</span><span>Live countdown &amp; RSVP</span></div>
+          <div><span class="benefit-icon" aria-hidden="true">↗</span><span>Shareable invitation links</span></div>
+        </div>
+      </div>
+      <section class="collection section wrap" id="collection">
+        <div class="section-top">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> The collection</div><h2>Explore the <em>designs</em></h2></div>
+          <p>Find a design for your celebration, open the live preview, and make it your own.</p>
+        </div>
+        <div class="collection-tools">
+          <div class="filters" role="group" aria-label="Filter designs by occasion"></div>
+          <div class="tool-fields">
+            <label class="search-field"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search designs" aria-label="Search designs"></label>
+            <label class="sort-field"><span class="sr-only">Sort designs</span><select id="sort"><option value="featured">Featured</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+          </div>
+        </div>
+        <div class="results-line" aria-live="polite" id="results-line"></div>
+        <div class="design-grid" id="design-grid"></div>
+      </section>
+      <section class="pricing section" id="pricing">
+        <div class="wrap pricing-inner">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> Pricing</div><h2>One invitation, <em>one price.</em></h2>
+          <p>Choose an illustrated design, add your celebration details and publish your own shareable invitation.</p></div>
+          <div class="price-card"><span class="small-label">Digital invitation</span><strong>₹499</strong><p>Includes personalization, event schedule, photos, countdown and guest RSVPs.</p>
+          <button class="button button-dark" data-action="create">Request invitation →</button><p class="form-note" id="checkout-note" hidden></p></div>
+        </div>
+      </section>
+      <section class="features section" id="features">
+        <div class="wrap">
+          <div class="section-top">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> Inside the invitation</div><h2>Every detail, <em>considered</em></h2></div>
+            <p>Everything guests need, gathered into one invitation link.</p>
+          </div>
+          <div class="feature-grid" id="feature-grid">
+            <article><span class="feature-symbol" aria-hidden="true">✧</span><h3>Animated opening</h3><p>Invite guests to open an illustrated cover with a tap.</p></article>
+            <article><span class="feature-symbol" aria-hidden="true">◷</span><h3>Live countdown</h3><p>Count down the days, hours and minutes to your celebration.</p></article>
+            <article><span class="feature-symbol" aria-hidden="true">◇</span><h3>Event schedule</h3><p>Add ceremonies with dates, venues and calendar links.</p></article>
+            <article><span class="feature-symbol" aria-hidden="true">⌖</span><h3>Venue directions</h3><p>Give guests a direct link to directions for every event.</p></article>
+            <article><span class="feature-symbol" aria-hidden="true">✓</span><h3>Guest RSVPs</h3><p>See attendance and party sizes in your invitation dashboard.</p></article>
+            <article><span class="feature-symbol" aria-hidden="true">♫</span><h3>Photos &amp; music</h3><p>Add your own gallery photos and an optional audio track.</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="how section" id="how-it-works">
+        <div class="wrap">
+          <div class="eyebrow"><span class="eyebrow-line"></span> The process</div>
+          <h2>From design to <em>invitation</em></h2>
+          <div class="steps">
+            <article><span class="step-number">01</span><h3>Choose a design</h3><p>Browse the collection and open a preview of the style you love.</p></article>
+            <article><span class="step-number">02</span><h3 id="process-payment-title">Request &amp; arrange payment</h3><p id="process-payment-description">Choose a design and request an order. The studio will contact you to arrange payment.</p></article>
+            <article><span class="step-number">03</span><h3>Share your link</h3><p id="process-share-description">After payment is confirmed, use your private setup link to personalize and publish your invitation.</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="faq section wrap" id="faq">
+        <div class="eyebrow"><span class="eyebrow-line"></span> Good to know</div>
+        <h2>Frequently asked <em>questions</em></h2>
+        <div class="faq-list">
+          <details><summary>Can I personalize the invitation?</summary><p>Yes. Choose any design and add your names, date, venue, welcome message and celebration schedule. You can edit your published invitation from Manage published invite.</p></details>
+          <details><summary>How do guests RSVP?</summary><p>Guests open your invitation link and submit their name, attendance and party size. Open Manage published invite in the footer on the browser you used to create it to see their replies.</p></details>
+          <details><summary>Can I include several ceremonies?</summary><p>Yes. Add events such as Haldi, Mehendi, Sangeet, Nikah, Wedding or Reception, each with its own date and venue.</p></details>
+          <details><summary>How do I share the invitation?</summary><p>After publishing, copy the invitation link or use the WhatsApp sharing option. The website must be hosted at an address your guests can reach.</p></details>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <div class="wrap contact-inner">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> Contact the studio</div>
+            <h2>Let’s create <em>something special.</em></h2>
+            <p>Have a design in mind or need help with an invitation? Send us your details and tell us what you need.</p>
+            <div class="contact-details" id="contact-details"></div>
+          </div>
+          <div class="contact-actions">
+            <button class="button button-light" data-action="contact">Send a message <span aria-hidden="true">→</span></button>
+            <button class="contact-custom" data-action="custom">Request a custom design ↗</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="public-invitation" hidden></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="footer-brand" href="#top" data-brand>VivahLipi</a><p>Illustrated invitations for your celebration.</p></div>
+      <div class="footer-links"><a href="#collection">Designs</a><a href="#features">Features</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><span id="studio-links"></span><button data-action="privacy">Privacy</button><button data-action="dashboard">Manage published invite</button><details class="footer-studio"><summary>Studio access</summary><div><button data-action="inbox" id="inbox-link" hidden>Enquiries &amp; orders</button><button data-action="studio">Website settings</button></div></details></div>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" data-action="close" aria-label="Close dialog">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
