@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" fill="none" stroke="#a67942" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="leaf" stroke-width="1.25">
+      <path d="M0 0C-17-2-29-15-33-36C-14-32-3-18 0 0Z"/>
+      <path d="M0 0Q-13-19-33-36M-11-15l-1-12m-5 7-11-3"/>
+    </g>
+    <g id="flower" stroke-width="1.15">
+      <path d="M0-5C-14-23-8-35 0-27C8-35 14-23 0-5Z"/>
+      <path d="M5-3C15-22 29-20 24-10C36-6 28 5 5-3Z"/>
+      <path d="M4 3C27 7 31 19 20 20C19 32 7 27 4 3Z"/>
+      <path d="M-3 5C-5 28-17 33-20 22C-32 21-27 9-3 5Z"/>
+      <path d="M-5-2C-27 4-36-5-25-11C-30-21-17-25-5-2Z"/>
+      <circle r="5"/><circle r="2"/>
+    </g>
+  </defs>
+  <g stroke-width="1.6">
+    <path d="M-22 315Q75 304 127 217T217 85Q240 45 301 18"/>
+    <path d="M-18 305Q58 270 78 198T119 78Q130 43 163 16"/>
+    <path d="M25 295Q121 306 191 266T322 210"/>
+    <path d="M92 256Q122 206 167 192T251 139"/>
+    <path d="M62 248Q25 200 30 157"/>
+  </g>
+  <g>
+    <use href="#leaf" transform="translate(50 290) rotate(25)"/>
+    <use href="#leaf" transform="translate(76 273) rotate(100)"/>
+    <use href="#leaf" transform="translate(103 245) rotate(25)"/>
+    <use href="#leaf" transform="translate(124 220) rotate(110)"/>
+    <use href="#leaf" transform="translate(148 180) rotate(25)"/>
+    <use href="#leaf" transform="translate(167 151) rotate(105)"/>
+    <use href="#leaf" transform="translate(193 115) rotate(20)"/>
+    <use href="#leaf" transform="translate(222 78) rotate(95)"/>
+    <use href="#leaf" transform="translate(253 44) rotate(30)"/>
+    <use href="#leaf" transform="translate(57 249) rotate(-35)"/>
+    <use href="#leaf" transform="translate(72 214) rotate(85)"/>
+    <use href="#leaf" transform="translate(85 175) rotate(-30)"/>
+    <use href="#leaf" transform="translate(99 126) rotate(85)"/>
+    <use href="#leaf" transform="translate(119 80) rotate(-25)"/>
+    <use href="#leaf" transform="translate(140 44) rotate(85)"/>
+    <use href="#leaf" transform="translate(111 292) rotate(145)"/>
+    <use href="#leaf" transform="translate(158 276) rotate(40)"/>
+    <use href="#leaf" transform="translate(201 260) rotate(145)"/>
+    <use href="#leaf" transform="translate(252 235) rotate(40)"/>
+    <use href="#leaf" transform="translate(293 219) rotate(145)"/>
+    <use href="#leaf" transform="translate(158 196) rotate(35)"/>
+    <use href="#leaf" transform="translate(204 172) rotate(115)"/>
+    <use href="#flower" transform="translate(301 18) scale(.8)"/>
+    <use href="#flower" transform="translate(163 16) scale(.65)"/>
+    <use href="#flower" transform="translate(322 210) scale(.85)"/>
+    <use href="#flower" transform="translate(251 139) scale(.8)"/>
+    <use href="#flower" transform="translate(30 157) scale(.65)"/>
+  </g>
+</svg>
